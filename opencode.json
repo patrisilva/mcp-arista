@@ -1,0 +1,14 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "CVP MCP Server": {
+      "type": "local",
+      "command": [
+        "uv",
+        "run",
+        "/Users/patrickgomesdasilva/Documents/REPOS/mcp-cvp-fun/mcp_server_rest_claude.py"
+      ],
+      "enabled": true
+    }
+  }
+}
